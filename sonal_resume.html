@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sonal- Resume</title>
+    <style>
+        :root {
+            --primary-color: #342f2f;
+            --accent-color: #2980b9;
+            --bg-color: #f4f7f6;
+            --text-color: #333;
+            --sidebar-bg: #fff;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 40px auto;
+            background: white;
+            box-shadow: 0 0 20px rgba(0,0,0,0.1);
+            display: grid;
+            grid-template-columns: 300px 1fr;
+        }
+
+       
+        aside {
+            background-color: var(--primary-color);
+            color: white;
+            padding: 30px 20px;
+        }
+
+        .profile-img-placeholder img {
+            width: 150px;
+            height: 150px;
+            background-color: #ecf0f1;
+            border-radius: 50%;
+            margin: 0 auto 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--primary-color);
+            font-weight: bold;
+            font-size: 3rem;
+        }
+
+        aside h1 {
+            font-size: 1.8rem;
+            text-align: center;
+            margin-bottom: 5px;
+        }
+
+        aside .subtitle {
+            text-align: center;
+            font-size: 1rem;
+            font-weight: 300;
+            margin-bottom: 30px;
+            opacity: 0.9;
+        }
+
+        aside h3 {
+            border-bottom: 1px solid rgba(255,255,255,0.3);
+            padding-bottom: 5px;
+            margin-bottom: 15px;
+            margin-top: 30px;
+            text-transform: uppercase;
+            font-size: 1rem;
+            letter-spacing: 1px;
+        }
+
+        .contact-info div {
+            margin-bottom: 10px;
+            font-size: 0.9rem;
+            word-wrap: break-word;
+        }
+
+        .contact-info a {
+            color: white;
+            text-decoration: none;
+        }
+
+        .contact-info a:hover {
+            text-decoration: underline;
+        }
+
+        .skill-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+
+        .skill-tag {
+            background: rgba(255,255,255,0.1);
+            padding: 4px 8px;
+            border-radius: 4px;
+            font-size: 0.85rem;
+        }
+
+        .edu-block, .cert-block {
+            margin-bottom: 15px;
+        }
+
+        .edu-block h4 {
+            font-size: 0.95rem;
+            margin-bottom: 2px;
+        }
+
+        .edu-block span {
+            font-size: 0.85rem;
+            opacity: 0.8;
+            display: block;
+        }
+
+     
+        main {
+            padding: 40px;
+            background-color: white;
+        }
+
+        main h2 {
+            color: var(--primary-color);
+            border-bottom: 2px solid var(--accent-color);
+            padding-bottom: 5px;
+            margin-bottom: 20px;
+            margin-top: 30px;
+            text-transform: uppercase;
+            font-size: 1.4rem;
+        }
+        
+        main h2:first-of-type {
+            margin-top: 0;
+        }
+
+        .summary {
+            margin-bottom: 30px;
+            font-size: 1rem;
+            color: #555;
+        }
+
+        .job-card, .project-card {
+            margin-bottom: 25px;
+        }
+
+        .job-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            margin-bottom: 5px;
+        }
+
+        .job-title {
+            font-weight: bold;
+            font-size: 1.1rem;
+            color: var(--primary-color);
+        }
+
+        .job-company {
+            font-weight: 600;
+            color: var(--accent-color);
+        }
+
+        .date {
+            font-size: 0.9rem;
+            color: #777;
+            font-style: italic;
+        }
+
+        ul {
+            list-style-position: inside;
+            margin-left: 5px;
+        }
+
+        li {
+            margin-bottom: 5px;
+            font-size: 0.95rem;
+        }
+
+        .project-link {
+            font-size: 0.9rem;
+            color: var(--accent-color);
+            text-decoration: none;
+            display: inline-block;
+            margin-top: 5px;
+        }
+        
+        .declaration {
+            margin-top: 50px;
+            font-size: 0.85rem;
+            color: #777;
+            border-top: 1px solid #eee;
+            padding-top: 20px;
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                grid-template-columns: 1fr;
+                margin: 0;
+            }
+            
+            aside {
+                padding: 30px;
+            }
+        }
+    </style>
+</head>        
+<body>
+
+<div class="container">
+    <aside>
+        <div class="profile-img-placeholder"><img src="blob:https://web.whatsapp.com/eadbf8e4-6558-46d7-a631-5368ae95cd33" alt=""></div>
+        
+        <h1>Sonal Pandey</h1>
+        <div class="subtitle">BCA</div>
+
+        <div class="contact-info">
+            <h3>Contact</h3>
+            <div>📍 Nagpur, India</div>
+            <div>📞 <a href="tel:+919730662795">+91 9730662795</a></div>
+            <div>✉️ <a href="/">sp3602386@gmail.com</a></div>
+            <div>🔗 <a href="/" target="_blank">LinkedIn Profile</a></div>
+            <div>💻 <a href="/" target="_blank">GitHub Profile</a></div>
+        </div>
+
+        <h3>Education</h3>
+        <div class="edu-block">
+            <h4>G.H Raisoni University,Amravati</h4>
+            <span>BCA</span>
+            <span>2023-2026 | CGPA: 8.0</span>
+        </div>
+        <div class="edu-block">
+            <h4>Hadas Junior College,Nagpur</h4>
+            <span>HSC (Science)</span>
+            
+        </div>
+        <div class="edu-block">
+            <h4>Sheeladevi Public School,Nagpur</h4>
+            <span>SSC (10th)</span>
+            
+        </div>
+
+        <h3>Skills</h3>
+        <div class="skill-tags">
+            <span class="skill-tag">Java</span>
+            <span class="skill-tag">React.js</span>
+            <span class="skill-tag">Node.js</span>
+            <span class="skill-tag">MySQL</span>
+            <span class="skill-tag">MongoDB</span>
+            <span class="skill-tag">HTML</span>
+            <span class="skill-tag">CSS</span>
+            <span class="skill-tag">Git</span>
+        </div>
+
+        <h3>Certifications</h3>
+        <ul style="list-style: none; margin: 0; padding: 0;">
+            <li style="margin-bottom: 10px; font-size: 0.85rem;">• React Js</li>
+            <li style="margin-bottom: 10px; font-size: 0.85rem;">• Full Stack java</li>
+            <li style="margin-bottom: 10px; font-size: 0.85rem;">• HTML Css Js</li>
+        </ul>
+    </aside>
+
+    <main>
+        <h2>Profile Summary</h2>
+        <p class="summary">
+            To work in a dynamic and challenging environment where I can utilize my
+ technical skills, problem-solving abilities, and academic knowledge in
+ Computer Applications to contribute to organizational growth while
+ enhancing my expertise and learning opportunities
+        </p>
+
+        <h2>Internship</h2>
+        
+        <div class="job-card">
+            <div class="job-header">
+                <span class="job-company">KAVIN INDIA Pvt Ltd</span>
+                <span class="date">september 2025 - November 2025</span>
+            </div>
+            <div class="job-title">React Js</div>
+            <ul>
+                <li>Developing React websites.</li>
+                
+            </ul>
+        </div>
+
+        <div class="job-card">
+            <div class="job-header">
+                <span class="job-company">KAVIN INDIA Pvt Ltd</span>
+                <span class="date">December 2025 - January 2026</span>
+            </div>
+            <div class="job-title">Java</div>
+            <ul>
+                <li>Devloping java logic for backend.</li>
+                
+            </ul>
+        </div>
+
+        <h2>Selected Projects</h2>
+
+        <div class="project-card">
+            <div class="job-title">Green Space Finder</div>
+            <p> Built the front-end for locating nearby gardens and tourist places.
+ Enhanced user experience with search and filter functionalities</p>
+            <a href="" class="project-link">View Project on GitHub</a>
+        </div>
+
+        <div class="project-card">
+            <div class="job-title">Portfolio</div>
+            <p>Created a responsive portfolio to showcase projects and skills.
+ Improved navigation and user interaction through structured design</p>
+            <a href="" class="project-link">View Project on GitHub</a>
+        </div>
+
+        <div class="project-card">
+            <div class="job-title">clue trail 404-not-found</div>
+            <p>
+ Developed a platform to access and comment on recent and historical
+ crime cases.
+ Implemented a secure Python back-end for data management and
+ processing.
+ Designed a user-friendly interface for easy navigation and case
+ exploration.</p>
+            <a href="" class="project-link">View Project on GitHub</a>
+        </div>
+
+        <h2>Achievements</h2>
+        <ul>
+            <li>Certificate in Anchoring – Organized and hosted college events with
+ effective communication</li>
+            <li> Certificate in Decoration – Participated in event decoration teams and
+ contributed creative ideas</li>
+            <li>Dance Participation – Performed in cultural programs at college level</li>
+            
+            <li>English Olympiad – Successfully completed the English Olympiad at school
+ level</li>
+        </ul>
+
+        <div class="declaration">
+            <p>Declaration: I hereby declare that all the information provided above is true and authentic to the best of my knowledge.</p>
+        </div>
+    </main>
+</div>
+
+</body>
+</html>
